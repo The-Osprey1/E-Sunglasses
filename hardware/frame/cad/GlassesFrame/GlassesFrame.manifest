@@ -1,0 +1,10 @@
+{
+    "autodeskProduct": "Fusion360",
+    "type": "script",
+    "author": "E-Sunglasses project",
+    "description": {
+        "": "Builds the electronic sunglasses frame v0a (front, bezels, temples, electronics box)."
+    },
+    "supportedOS": "windows|mac",
+    "editEnabled": true
+}
